@@ -1,0 +1,28 @@
+﻿# Secrets
+.env
+camera.json
+backend/camera.json
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+
+# JS / TS / Next
+node_modules/
+.next/
+dist/
+
+# Android
+.gradle/
+build/
+.idea/
+local.properties
+
+# WhatsApp
+whatsapp-gateway/auth_info/
+
+# Misc
+*.log
+nul
